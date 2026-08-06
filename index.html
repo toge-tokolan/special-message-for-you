@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Special ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="heart-loader">❤️</div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Background Elements -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    <div class="floating-hearts-bg" id="floating-hearts-bg"></div>
+
+    <!-- Music Player -->
+    <div id="music-player">
+        <button id="music-btn">🎵</button>
+        <audio id="bg-music" loop>
+            <source src="assets/music/cinta-luar-biasa.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    
+    <!-- Music Notification -->
+    <div id="music-notification" class="hidden">
+        Klik ikon musik untuk memutar lagu ❤️
+    </div>
+
+    <!-- SECTION 1: Landing Page -->
+    <section id="section-1" class="fullscreen-section">
+        <div class="content fade-in">
+            <h1 class="main-title">Hey, Someone Special ❤️</h1>
+            <p class="subtitle">I made something just for you.</p>
+            <button id="open-btn" class="btn ripple">Open</button>
+        </div>
+    </section>
+
+    <!-- Content Wrapper (Hidden initially) -->
+    <div id="main-content" class="hidden">
+        
+        <!-- SECTION 2: Little Message -->
+        <section id="section-2" class="fullscreen-section">
+            <div class="glass-card fade-up">
+                <p id="typing-text" class="typing-content"></p>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Why You Are Special -->
+        <section id="section-3" class="padding-section">
+            <h2 class="section-title fade-up">Why You're So Special To Me</h2>
+            <div class="cards-grid">
+                <div class="special-card fade-up">
+                    <div class="icon">❤️</div>
+                    <h3>Your Smile</h3>
+                </div>
+                <div class="special-card fade-up" style="transition-delay: 0.1s;">
+                    <div class="icon">🌸</div>
+                    <h3>Your Kindness</h3>
+                </div>
+                <div class="special-card fade-up" style="transition-delay: 0.2s;">
+                    <div class="icon">🌙</div>
+                    <h3>Your Presence</h3>
+                </div>
+                <div class="special-card fade-up" style="transition-delay: 0.3s;">
+                    <div class="icon">✨</div>
+                    <h3>Your Personality</h3>
+                </div>
+                <div class="special-card fade-up" style="transition-delay: 0.4s;">
+                    <div class="icon">😊</div>
+                    <h3>Your Laugh</h3>
+                </div>
+                <div class="special-card fade-up" style="transition-delay: 0.5s;">
+                    <div class="icon">💖</div>
+                    <h3>Everything About You</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: A Letter -->
+        <section id="section-4" class="fullscreen-section">
+            <div class="envelope-wrapper fade-up" id="envelope-wrapper">
+                <div class="envelope">
+                    <div class="flap"></div>
+                    <div class="letter">
+                        <div class="letter-content handwriting">
+                            <p>My dearest,</p>
+                            <p>As I sit down to write this, I find myself smiling just thinking about you. It's funny how someone can walk into your life and suddenly, everything feels brighter and warmer.</p>
+                            <p>I never expected to find such comfort in another person. Every time my phone lights up with your name, my heart skips a little beat. I love the way you see the world, your infectious laugh, and the simple kindness you show to everyone.</p>
+                            <p>You are not just a wonderful person; you are my safe space. I admire your strength, your passion, and your beautiful mind.</p>
+                            <p>With all my heart❤️</p>
+                        </div>
+                    </div>
+                    <div class="envelope-front"></div>
+                    <div class="heart-seal">❤️</div>
+                </div>
+                <p class="click-instruction">Click to open</p>
+            </div>
+        </section>
+
+        <!-- SECTION 5: The Question -->
+        <section id="section-5" class="fullscreen-section romantic-bg">
+            <div class="question-container fade-up">
+                <h1 class="question-text">So...<br>Will You Be My Girlfriend?</h1>
+                <div class="buttons-container">
+                    <button id="yes-btn" class="btn btn-yes ripple">YES ❤️</button>
+                    <button id="no-btn" class="btn btn-no">NO 😅</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popup for YES -->
+        <div id="yes-popup" class="hidden">
+            <div class="popup-content glass-card">
+                <h2>You just made me the happiest person alive ❤️</h2>
+                <p>I promise to cherish every moment with you.</p>
+                <button id="begin-story-btn" class="btn ripple">Begin Our Story</button>
+            </div>
+        </div>
+
+        <!-- SECTION 6: Ending -->
+        <section id="section-6" class="fullscreen-section night-sky hidden">
+            <div class="stars"></div>
+            <div class="shooting-stars"></div>
+            <div class="ending-content fade-up">
+                <p>No matter what your answer is,</p>
+                <p>Thank you for taking the time to read this.</p>
+                <p>Meeting you has been one of the most beautiful things in my life.</p>
+                <p>You'll always have a special place in my heart. ✨</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
